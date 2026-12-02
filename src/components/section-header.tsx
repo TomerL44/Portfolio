@@ -1,7 +1,7 @@
 import { Fragment } from "react";
 import { site } from "@/lib/data";
 
-/** Highlights "~/" and "./" path segments in green, like a shell prompt. */
+/** Highlights "~/" and "./" path segments in the accent color, like a shell prompt. */
 function Command({ cmd }: { cmd: string }) {
   const parts = cmd.split(/(~\/|\.\/)/);
   return (

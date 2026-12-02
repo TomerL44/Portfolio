@@ -3,8 +3,8 @@
 import { useEffect, useRef } from "react";
 
 const GLYPHS = "!@#$%^&*{}[]<>/\\|=+~?;:0123456789abcdefABCDEF";
-const COLORS = ["#2f3237", "#4a4d53", "#76787d", "#7df2b0"];
-// cumulative weights for COLORS: dark, mid, faint, green
+const COLORS = ["#2f3237", "#4a4d53", "#76787d", "#7cc4ff"];
+// cumulative weights for COLORS: dark, mid, faint, accent
 const WEIGHTS = [0.3, 0.62, 0.84, 1];
 
 interface Particle {

@@ -8,7 +8,7 @@ const RADIUS = GAP * 3.2;
 
 /**
  * Fixed background: a grid of dim dots. Around the pointer a halo forms —
- * dots grow and turn green with radial falloff, like a flashlight.
+ * dots grow and turn blue with radial falloff, like a flashlight.
  * Hovering a project row widens and brightens the halo.
  */
 export function DotGrid() {
@@ -61,7 +61,7 @@ export function DotGrid() {
           const t = 1 - d / r;
           const k = t * t * cur.on;
           const s = BASE_SIZE + k * (2.4 + cur.boost);
-          ctx.fillStyle = `rgba(125,242,176,${(0.12 + k * (0.7 + cur.boost * 0.2)).toFixed(3)})`;
+          ctx.fillStyle = `rgba(124, 196, 255,${(0.12 + k * (0.7 + cur.boost * 0.2)).toFixed(3)})`;
           ctx.fillRect(x - s / 2, y - s / 2, s, s);
         }
       }
