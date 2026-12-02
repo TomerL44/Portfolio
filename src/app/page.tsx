@@ -1,28 +1,27 @@
-import { Navbar } from "@/components/sections/navbar";
-import { Hero } from "@/components/sections/hero";
-import { AboutBento } from "@/components/sections/about-bento";
-import { Projects } from "@/components/sections/projects";
-import { Timeline } from "@/components/sections/timeline";
-import { Terminal } from "@/components/sections/terminal";
-import { Contact } from "@/components/sections/contact";
-import { Footer } from "@/components/sections/footer";
+import { BootScreen } from "@/components/boot-screen";
+import { CrtOverlay } from "@/components/crt-overlay";
+import { DotGrid } from "@/components/dot-grid";
+import { Shell } from "@/components/shell";
+import { Hero } from "@/components/hero";
+import { About } from "@/components/about";
+import { Work } from "@/components/work";
+import { Connect } from "@/components/connect";
+import { Footer } from "@/components/footer";
 
-/**
- * Home — Main page composing all portfolio sections.
- */
 export default function Home() {
   return (
     <>
-      <Navbar />
-      <main>
+      <DotGrid />
+      <Shell />
+      <main id="main">
         <Hero />
-        <AboutBento />
-        <Projects />
-        <Timeline />
-        <Terminal />
-        <Contact />
+        <About />
+        <Work />
+        <Connect />
+        <Footer />
       </main>
-      <Footer />
+      <CrtOverlay />
+      <BootScreen />
     </>
   );
 }

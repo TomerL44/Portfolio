@@ -1,6 +1,6 @@
 # Tomer Levy — Portfolio
 
-A modern, high-performance developer portfolio built with Next.js 16, React 19, Tailwind CSS, and Framer Motion.
+A terminal / CRT-styled developer portfolio built with Next.js 16, React 19, plain CSS and Canvas 2D.
 
 ## 🚀 Live Demo
 - Deployed on **[Vercel](https://vercel.com)**
@@ -8,8 +8,8 @@ A modern, high-performance developer portfolio built with Next.js 16, React 19, 
 ## 🛠️ Tech Stack
 - **Framework:** Next.js (App Router, Turbopack)
 - **Language:** TypeScript
-- **Styling:** Tailwind CSS
-- **Animations:** Framer Motion & Lucide Icons
+- **Styling:** Plain CSS with design tokens (no framework)
+- **Effects:** Canvas 2D (ASCII name with scramble + cursor repulsion, background dot grid), IntersectionObserver reveals
 - **Deployment:** Vercel
 
 ## 📂 Featured Projects
@@ -18,6 +18,9 @@ A modern, high-performance developer portfolio built with Next.js 16, React 19, 
 - **Autonomous Support Agent:** Multi-agent autonomous customer support platform with real-time analytics.
 - **MineSweeper:** Desktop Minesweeper recreation with custom algorithms and classic UI.
 - **Green Zebra (CloudCompEX):** Collaborative cloud-native orchid care system deployed on AWS.
+
+## ✏️ Editing content
+All text, projects and links live in `src/lib/data.ts`. The pixel-art portrait is `public/portrait.webp` (a generated placeholder — replace it with your own 1:1 image).
 
 ## 💻 Running Locally
 
