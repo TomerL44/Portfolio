@@ -20,7 +20,7 @@ A terminal / CRT-styled developer portfolio built with Next.js 16, React 19, pla
 - **Green Zebra (CloudCompEX):** Collaborative cloud-native orchid care system deployed on AWS.
 
 ## ✏️ Editing content
-All text, projects and links live in `src/lib/data.ts`. The pixel-art portrait is `public/portrait.webp` (a generated placeholder — replace it with your own 1:1 image).
+All text, projects and links live in `src/lib/data.ts`. The portrait is `public/portrait.webp` (1:1 image).
 
 ## 💻 Running Locally
 

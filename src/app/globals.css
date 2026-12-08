@@ -760,7 +760,6 @@ html.booting .boot,
   width: 100%;
   aspect-ratio: 1 / 1;
   object-fit: cover;
-  image-rendering: pixelated;
   filter: grayscale(0.55) contrast(1.05) brightness(0.95);
   transition: filter 0.5s var(--ease);
 }

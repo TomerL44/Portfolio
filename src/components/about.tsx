@@ -1,4 +1,4 @@
-/* eslint-disable @next/next/no-img-element -- pixel art must stay unoptimised (image-rendering: pixelated) */
+/* eslint-disable @next/next/no-img-element -- portrait is a pre-sized static asset */
 import { SectionHeader } from "./section-header";
 import { aboutLines, aboutMeta, personalInfo } from "@/lib/data";
 
@@ -81,7 +81,7 @@ export function About() {
           <div className="pfp__img">
             <img
               src={personalInfo.portrait}
-              alt="Pixel-art portrait of Tomer on a starry background"
+              alt="Illustrated portrait of Tomer at his desk with a laptop"
               width={512}
               height={512}
               loading="lazy"
